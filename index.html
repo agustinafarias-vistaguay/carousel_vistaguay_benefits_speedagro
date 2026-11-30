@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>SpeedAgro × Vistaguay | Beneficios para Productores y Asesores</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        "surface": "#faf9fe",
+                        "background": "#faf9fe",
+                        "on-surface": "#1a1b1f",
+                        "on-surface-variant": "#414755",
+                        "outline-variant": "#c1c6d7",
+                        sa: {
+                            dark: '#0A3622',        // Verde bosque profundo oficial SpeedAgro
+                            medium: '#134E32',      // Verde institucional medio SpeedAgro
+                            soft: 'rgba(10, 54, 34, 0.08)',
+                            highlight: '#FFFBEB',   // Fondo cálido sutil para tarjeta destacada
+                            gold: '#FACC15',        // Amarillo dorado institucional SpeedAgro
+                            goldHover: '#EAB308'
+                        }
+                    },
+                    spacing: {
+                        "xs": "4px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "xl": "32px",
+                        "xxl": "48px",
+                        "margin-mobile": "20px",
+                        "gutter-mobile": "16px"
+                    },
+                    fontSize: {
+                        "custom-h1": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "custom-sub": ["19px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+                        "custom-section": ["16px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600" }],
+                        "custom-label": ["13px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "custom-card-title": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
+                        "custom-caption": ["11px", { "lineHeight": "14px", "fontWeight": "400" }],
+                        "custom-xs": ["10px", { "lineHeight": "12px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #faf9fe;
+            color: #1a1b1f;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="flex justify-center min-h-screen">
+
+    <!-- Contenedor Mobile-First estándar de Vistaguay WebView -->
+    <main class="w-full max-w-[480px] bg-background min-h-screen shadow-lg relative pb-xxl overflow-x-hidden">
+
+        <!-- 1. BLOQUE HERO -->
+        <section class="pt-[60px] px-margin-mobile flex flex-col gap-md">
+            <h1 class="text-custom-h1 text-sa-dark uppercase">
+                ASEGURÁ LA MÁXIMA EFICIENCIA EN CADA LOTE APLICADO CON DRON.
+            </h1>
+            <p class="text-custom-sub text-on-surface-variant">
+                Tecnología SpeedAgro en coadyuvantes y compatibilizadores diseñada para proteger la calidad de caldo y
+                el rendimiento de tus cultivos.
+            </p>
+
+            <!-- Imagen Hero Horizontal Redondeada -->
+            <div
+                class="aspect-[2/1] w-full rounded-xl overflow-hidden mt-sm shadow-sm border border-outline-variant/30 bg-white relative">
+                <img src="images/hero.jfif"
+                    onerror="this.onerror=null; this.src='https://placehold.co/800x400/F8F9FA/0A3622?text=Dron+Agricola+Pulverizando';"
+                    alt="Dron agrícola pulverizando sobre lote" class="w-full h-full object-cover" />
+            </div>
+        </section>
+
+        <!-- 2. SECCIÓN: SOLUCIONES PARA TUS APLICACIONES (Grilla invertida: 1 destacada arriba + 2 columnas abajo) -->
+        <section class="mt-xl px-margin-mobile">
+            <div class="flex flex-col gap-xs mb-md">
+                <h2 class="text-custom-section text-on-surface">
+                    Soluciones para tus aplicaciones
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-2 gap-md">
+                <!-- Tarjeta 1 ARRIBA (Ancho completo - Producto DESTACADO para Productores con estrella centrada) -->
+                <div
+                    class="col-span-2 relative bg-sa-highlight rounded-xl p-md pt-6 border-2 border-sa-gold shadow-sm flex flex-col items-center text-center gap-sm">
+
+                    <div class="w-10 h-10 rounded-full bg-sa-dark text-white flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5 block" fill="none" stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3z" />
+                        </svg>
+                    </div>
+                    <div class="flex flex-col gap-xs">
+                        <h3 class="text-custom-card-title text-sa-dark leading-tight">
+                            SpeedWet Xion Silicongel
+                        </h3>
+                        <p class="text-custom-caption text-on-surface-variant max-w-sm">
+                            Coadyuvante multiacción más concentrado y con el balance exacto de activos pensado para las
+                            nuevas tecnologías de aplicación aérea. Garantiza cobertura y penetración óptima.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2 ABAJO IZQ: SpeedWet MixFlow -->
+                <div
+                    class="bg-white rounded-xl p-md border border-outline-variant/30 shadow-sm flex flex-col items-center text-center gap-sm">
+                    <div
+                        class="w-10 h-10 rounded-full bg-sa-soft text-sa-dark flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5 block" fill="none" stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M9.5 4h5M10.5 4v5.2L6.2 17a1.5 1.5 0 001.3 2.25h9A1.5 1.5 0 0017.8 17l-4.3-7.8V4" />
+                        </svg>
+                    </div>
+                    <div class="flex flex-col gap-xs">
+                        <h3 class="text-custom-card-title text-on-surface leading-tight">
+                            SpeedWet MixFlow
+                        </h3>
+                        <p class="text-custom-caption text-on-surface-variant">
+                            Compatibilizador preventivo de mezclas que garantiza estabilidad físico-química entre
+                            múltiples activos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 3 ABAJO DER: SpeedWet Helix Clean -->
+                <div
+                    class="bg-white rounded-xl p-md border border-outline-variant/30 shadow-sm flex flex-col items-center text-center gap-sm">
+                    <div
+                        class="w-10 h-10 rounded-full bg-sa-soft text-sa-dark flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5 block" fill="none" stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M12 3.5C7.5 8.5 5.5 11.8 5.5 14.5a6.5 6.5 0 1013 0c0-2.7-2-6-6.5-11z" />
+                        </svg>
+                    </div>
+                    <div class="flex flex-col gap-xs">
+                        <h3 class="text-custom-card-title text-on-surface leading-tight">
+                            SpeedWet Helix Clean
+                        </h3>
+                        <p class="text-custom-caption text-on-surface-variant">
+                            Limpiador y desincrustante profundo para evitar contaminación cruzada entre lotes y
+                            cultivos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SECCIÓN: BENEFICIOS POR SER PARTE DE VISTAGUAY -->
+        <section class="mt-xl px-margin-mobile">
+            <h2 class="text-custom-section text-on-surface mb-md">
+                Beneficios por ser parte de Vistaguay
+            </h2>
+
+            <div class="flex flex-col gap-md">
+                <!-- Tarjeta 1: Registro en GreenerStore -->
+                <div
+                    class="bg-white rounded-xl p-md border border-outline-variant/30 shadow-sm flex items-center justify-between gap-sm">
+                    <div class="flex flex-col">
+                        <span class="text-custom-label font-bold text-on-surface">
+                            Regalo de bienvenida al registrarte en GreenerStore
+                        </span>
+                    </div>
+                    <div class="text-right flex-shrink-0">
+                        <span
+                            class="inline-block bg-sa-gold text-sa-dark text-custom-caption font-extrabold px-3 py-1.5 rounded-lg leading-tight shadow-sm">
+                            1 botella Xion Silicongel<br>(250 ml) gratis
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2: Primera Compra -->
+                <div
+                    class="bg-white rounded-xl p-md border border-outline-variant/30 shadow-sm flex items-center justify-between gap-sm">
+                    <div class="flex flex-col">
+                        <span class="text-custom-label font-bold text-on-surface">
+                            En tu primera compra de un bidón de MixFlow (5 L)
+                        </span>
+                    </div>
+                    <div class="text-right flex-shrink-0">
+                        <span
+                            class="inline-block bg-sa-dark text-white text-custom-caption font-extrabold px-3 py-1.5 rounded-lg leading-tight shadow-sm">
+                            1 botella Xion Silicongel<br>(250 ml) de regalo
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. SECCIÓN: SUMATE EN 3 SIMPLES PASOS (Vertical Stepper 1, 2, 3) -->
+        <section class="mt-xl px-margin-mobile">
+            <h2 class="text-custom-section text-on-surface mb-md">
+                Sumate en 3 simples pasos
+            </h2>
+
+            <div class="flex flex-col">
+                <!-- Paso 1 -->
+                <div class="relative flex gap-md">
+                    <div class="flex flex-col items-center">
+                        <div
+                            class="w-10 h-10 rounded-full bg-sa-gold text-sa-dark text-custom-section font-bold flex items-center justify-center z-10 shrink-0 shadow-sm">
+                            1
+                        </div>
+                        <div class="w-[2px] flex-1 bg-outline-variant/30 my-1"></div>
+                    </div>
+                    <div class="flex-1 bg-white p-md rounded-xl shadow-sm border border-outline-variant/30 mb-md">
+                        <h3 class="text-custom-label text-on-surface font-bold">
+                            Completá el formulario y registrate en GreenerStore
+                        </h3>
+                        <p class="text-custom-caption text-on-surface-variant mt-xs">
+                            Completá tus datos en el formulario externo y seleccioná el perfil <strong
+                                class="text-on-surface">Productor</strong>.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Paso 2 -->
+                <div class="relative flex gap-md">
+                    <div class="flex flex-col items-center">
+                        <div
+                            class="w-10 h-10 rounded-full bg-sa-gold text-sa-dark text-custom-section font-bold flex items-center justify-center z-10 shrink-0 shadow-sm">
+                            2
+                        </div>
+                        <div class="w-[2px] flex-1 bg-outline-variant/30 my-1"></div>
+                    </div>
+                    <div class="flex-1 bg-white p-md rounded-xl shadow-sm border border-outline-variant/30 mb-md">
+                        <h3 class="text-custom-label text-on-surface font-bold">
+                            Retirá tu regalo
+                        </h3>
+                        <p class="text-custom-caption text-on-surface-variant mt-xs">
+                            En menos de 48 hs te asignan tu distribuidor cercano para retirar tu botella de bienvenida.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Paso 3 -->
+                <div class="relative flex gap-md">
+                    <div class="flex flex-col items-center">
+                        <div
+                            class="w-10 h-10 rounded-full bg-sa-gold text-sa-dark text-custom-section font-bold flex items-center justify-center z-10 shrink-0 shadow-sm">
+                            3
+                        </div>
+                    </div>
+                    <div class="flex-1 bg-white p-md rounded-xl shadow-sm border border-outline-variant/30">
+                        <h3 class="text-custom-label text-on-surface font-bold">
+                            Activá más beneficios
+                        </h3>
+                        <p class="text-custom-caption text-on-surface-variant mt-xs">
+                            Al realizar tu primera compra en el distribuidor, accedés automáticamente a los regalos
+                            extra.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. TARJETA DE CIERRE Y DOBLE CALL TO ACTION -->
+        <section class="mt-xxl px-margin-mobile">
+            <div
+                class="bg-sa-dark rounded-2xl p-lg flex flex-col items-center gap-md shadow-xl shadow-sa-dark/20 text-center">
+                <h2 class="text-white text-custom-sub font-semibold leading-tight mb-xs">
+                    Potenciá cada aplicación y accedé a tus beneficios exclusivos.
+                </h2>
+
+                <!-- CTA Principal: Carga de formulario externo -->
+                <a id="btn-registro"
+                    href="https://greenerstore.com.ar/ingresar/?redirect_to=https%3A%2F%2Fgreenerstore.com.ar%2F"
+                    target="_blank" rel="noopener noreferrer"
+                    class="w-full h-12 bg-sa-gold hover:bg-sa-goldHover active:scale-95 transition-all text-sa-dark font-bold text-custom-label rounded-full shadow-md flex items-center justify-center gap-2">
+                    <span>Completar formulario</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25">
+                        </path>
+                    </svg>
+                </a>
+
+                <!-- CTA Secundario: Comunidad técnica / Consultas de mezclas WhatsApp -->
+                <a id="btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer"
+                    class="w-full h-12 bg-transparent border border-white/30 hover:bg-white/10 active:scale-95 transition-all text-white font-semibold text-custom-label rounded-full flex items-center justify-center gap-2">
+                    <span>Consultas técnicas por WhatsApp</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- CIERRE CON LOGO DE SPEEDAGRO POR FUERA DE LA CARTA -->
+        <div class="pt-md flex items-center justify-center w-full">
+            <img src="images/Logo-Speed-Agro.png" alt="SpeedAgro" class="h-5 w-auto object-contain" />
+        </div>
+
+    </main>
+
+    <script>
+        // Feedback táctil en tarjetas (mismo comportamiento que index.html)
+        document.querySelectorAll('.bg-white, .bg-sa-highlight').forEach(card => {
+            card.addEventListener('touchstart', () => {
+                card.style.transform = 'scale(0.98)';
+                card.style.transition = 'transform 0.1s ease';
+            });
+            card.addEventListener('touchend', () => {
+                card.style.transform = 'scale(1)';
+            });
+        });
+
+        // Envío de postMessage al contenedor nativo de la app al hacer clic en los CTAs externos
+        document.querySelectorAll('#btn-registro, #btn-whatsapp').forEach(btn => {
+            btn.addEventListener('click', (event) => {
+                const targetUrl = btn.getAttribute('href');
+                if (!targetUrl || targetUrl === '#') return;
+
+                const payload = {
+                    type: 'OPEN_URL',
+                    url: targetUrl,
+                };
+
+                const isIframe = window.self !== window.parent;
+                const isReactNative = !!window.ReactNativeWebView;
+                const urlParams = new URLSearchParams(window.location.search);
+                const hasAppParam = urlParams.get('embed') === 'true' || urlParams.get('webview') === 'true' || urlParams.get('app') === 'true';
+
+                if (isIframe || isReactNative || hasAppParam) {
+                    event.preventDefault();
+                }
+
+                if (window.parent) {
+                    window.parent.postMessage(payload, '*');
+                }
+
+                if (window.ReactNativeWebView && typeof window.ReactNativeWebView.postMessage === 'function') {
+                    window.ReactNativeWebView.postMessage(JSON.stringify(payload));
+                }
+
+                window.postMessage(payload, '*');
+            });
+        });
+    </script>
+
+</body>
+
+</html>
