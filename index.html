@@ -24,11 +24,11 @@
                         "on-surface-variant": "#414755",
                         "outline-variant": "#c1c6d7",
                         sa: {
-                            dark: '#0A3622',        // Verde bosque profundo oficial SpeedAgro
-                            medium: '#134E32',      // Verde institucional medio SpeedAgro
+                            dark: '#0A3622',
+                            medium: '#134E32',
                             soft: 'rgba(10, 54, 34, 0.08)',
-                            highlight: '#FFFBEB',   // Fondo cálido sutil para tarjeta destacada
-                            gold: '#FACC15',        // Amarillo dorado institucional SpeedAgro
+                            highlight: '#FFFBEB',
+                            gold: '#FACC15',
                             goldHover: '#EAB308'
                         }
                     },
@@ -78,20 +78,75 @@
                 ASEGURÁ LA MÁXIMA EFICIENCIA EN CADA LOTE APLICADO CON DRON.
             </h1>
             <p class="text-custom-sub text-on-surface-variant">
-                Tecnología SpeedAgro en coadyuvantes y compatibilizadores diseñada para proteger la calidad de caldo y
-                el rendimiento de tus cultivos.
+                Alianza estratégica SpeedAgro × Vistaguay para proteger la calidad de caldo y el rendimiento de tus
+                cultivos.
             </p>
 
             <!-- Imagen Hero Horizontal Redondeada -->
             <div
                 class="aspect-[2/1] w-full rounded-xl overflow-hidden mt-sm shadow-sm border border-outline-variant/30 bg-white relative">
-                <img src="images/hero.jfif"
+                <img src="hero.jfif"
                     onerror="this.onerror=null; this.src='https://placehold.co/800x400/F8F9FA/0A3622?text=Dron+Agricola+Pulverizando';"
                     alt="Dron agrícola pulverizando sobre lote" class="w-full h-full object-cover" />
             </div>
         </section>
 
-        <!-- 2. SECCIÓN: SOLUCIONES PARA TUS APLICACIONES (Grilla invertida: 1 destacada arriba + 2 columnas abajo) -->
+        <!-- 2. SECCIÓN: LA ALIANZA (2 VERTICALES EXCLUSIVAS MIEMBROS VTG) -->
+        <section class="mt-xl px-margin-mobile">
+            <div class="flex items-center justify-between gap-2 mb-md">
+                <h2 class="text-custom-section text-on-surface">
+                    Una alianza pensada para vos
+                </h2>
+                <span
+                    class="bg-sa-dark text-sa-gold text-custom-xs font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full shrink-0">
+                    Solo Miembros VTG
+                </span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-md">
+                <!-- Vertical 1: Comunidad Técnica -->
+                <div class="bg-white rounded-xl p-md border border-outline-variant/30 shadow-sm flex flex-col gap-sm">
+                    <div class="w-9 h-9 rounded-full bg-sa-soft text-sa-dark flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5 block" fill="none" stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
+                        </svg>
+                    </div>
+                    <div class="flex flex-col gap-xs">
+                        <h3 class="text-custom-card-title text-sa-dark leading-tight">
+                            Comunidad Técnica de Expertos
+                        </h3>
+                        <p class="text-custom-caption text-on-surface-variant">
+                            Canal directo con referentes técnicos de SpeedAgro para evacuar dudas de mezclas, calidad de
+                            agua y compatibilidad.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Vertical 2: GreenerStore -->
+                <div class="bg-white rounded-xl p-md border border-outline-variant/30 shadow-sm flex flex-col gap-sm">
+                    <div class="w-9 h-9 rounded-full bg-sa-gold text-sa-dark flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5 block" fill="none" stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7" />
+                        </svg>
+                    </div>
+                    <div class="flex flex-col gap-xs">
+                        <h3 class="text-custom-card-title text-sa-dark leading-tight">
+                            Acceso Preferencial GreenerStore
+                        </h3>
+                        <p class="text-custom-caption text-on-surface-variant">
+                            Programa de beneficios de SpeedAgro con regalos de bienvenida, primera compra y suma de
+                            puntos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SECCIÓN: SOLUCIONES PARA TUS APLICACIONES (1 destacada arriba + 2 columnas abajo) -->
         <section class="mt-xl px-margin-mobile">
             <div class="flex flex-col gap-xs mb-md">
                 <h2 class="text-custom-section text-on-surface">
@@ -100,7 +155,7 @@
             </div>
 
             <div class="grid grid-cols-2 gap-md">
-                <!-- Tarjeta 1 ARRIBA (Ancho completo - Producto DESTACADO para Productores con estrella centrada) -->
+                <!-- Tarjeta 1 ARRIBA (Ancho completo - Producto DESTACADO para Productores) -->
                 <div
                     class="col-span-2 relative bg-sa-highlight rounded-xl p-md pt-6 border-2 border-sa-gold shadow-sm flex flex-col items-center text-center gap-sm">
 
@@ -113,7 +168,7 @@
                     </div>
                     <div class="flex flex-col gap-xs">
                         <h3 class="text-custom-card-title text-sa-dark leading-tight">
-                            SpeedWet Xion Silicongel
+                            SpeedWet Silicongel
                         </h3>
                         <p class="text-custom-caption text-on-surface-variant max-w-sm">
                             Coadyuvante multiacción más concentrado y con el balance exacto de activos pensado para las
@@ -144,7 +199,7 @@
                     </div>
                 </div>
 
-                <!-- Tarjeta 3 ABAJO DER: SpeedWet Helix Clean -->
+                <!-- Tarjeta 3 ABAJO DER: SpeedWet HelixClean -->
                 <div
                     class="bg-white rounded-xl p-md border border-outline-variant/30 shadow-sm flex flex-col items-center text-center gap-sm">
                     <div
@@ -157,7 +212,7 @@
                     </div>
                     <div class="flex flex-col gap-xs">
                         <h3 class="text-custom-card-title text-on-surface leading-tight">
-                            SpeedWet Helix Clean
+                            SpeedWet HelixClean
                         </h3>
                         <p class="text-custom-caption text-on-surface-variant">
                             Limpiador y desincrustante profundo para evitar contaminación cruzada entre lotes y
@@ -168,48 +223,54 @@
             </div>
         </section>
 
-        <!-- 3. SECCIÓN: BENEFICIOS POR SER PARTE DE VISTAGUAY -->
+        <!-- 4. SECCIÓN: BENEFICIOS POR SER MIEMBRO DE VTG -->
         <section class="mt-xl px-margin-mobile">
             <h2 class="text-custom-section text-on-surface mb-md">
-                Beneficios por ser parte de Vistaguay
+                Beneficios por ser miembro de VTG
             </h2>
 
             <div class="flex flex-col gap-md">
-                <!-- Tarjeta 1: Registro en GreenerStore -->
+                <!-- Tarjeta 1: Bienvenida (Anexo I - Clientes VTG) -->
                 <div
                     class="bg-white rounded-xl p-md border border-outline-variant/30 shadow-sm flex items-center justify-between gap-sm">
-                    <div class="flex flex-col">
-                        <span class="text-custom-label font-bold text-on-surface">
+                    <div class="flex flex-col gap-xs">
+                        <span class="text-custom-label font-bold text-on-surface leading-snug">
                             Regalo de bienvenida al registrarte en GreenerStore
+                        </span>
+                        <span class="text-custom-caption text-on-surface-variant">
+                            Programa de beneficios de SpeedAgro
                         </span>
                     </div>
                     <div class="text-right flex-shrink-0">
                         <span
                             class="inline-block bg-sa-gold text-sa-dark text-custom-caption font-extrabold px-3 py-1.5 rounded-lg leading-tight shadow-sm">
-                            1 botella Xion Silicongel<br>(250 ml) gratis
+                            1 botella Silicongel<br>(250 cc) gratis
                         </span>
                     </div>
                 </div>
 
-                <!-- Tarjeta 2: Primera Compra -->
+                <!-- Tarjeta 2: Primera Compra (Anexo I - 6 L Silicongel o 20 L MixFlow) -->
                 <div
                     class="bg-white rounded-xl p-md border border-outline-variant/30 shadow-sm flex items-center justify-between gap-sm">
-                    <div class="flex flex-col">
-                        <span class="text-custom-label font-bold text-on-surface">
-                            En tu primera compra de un bidón de MixFlow (5 L)
+                    <div class="flex flex-col gap-xs">
+                        <span class="text-custom-label font-bold text-on-surface leading-snug">
+                            En tu 1ª compra de 6 L (1 caja) de SpeedWet Silicongel o 20 L (1 caja) de SpeedWet MixFlow
+                        </span>
+                        <span class="text-custom-caption text-on-surface-variant">
+                            Además sumás puntos en GreenerStore
                         </span>
                     </div>
                     <div class="text-right flex-shrink-0">
                         <span
                             class="inline-block bg-sa-dark text-white text-custom-caption font-extrabold px-3 py-1.5 rounded-lg leading-tight shadow-sm">
-                            1 botella Xion Silicongel<br>(250 ml) de regalo
+                            1 botella Silicongel<br>(250 ml) de regalo
                         </span>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 4. SECCIÓN: SUMATE EN 3 SIMPLES PASOS (Vertical Stepper 1, 2, 3) -->
+        <!-- 5. SECCIÓN: SUMATE EN 3 SIMPLES PASOS -->
         <section class="mt-xl px-margin-mobile">
             <h2 class="text-custom-section text-on-surface mb-md">
                 Sumate en 3 simples pasos
@@ -230,7 +291,7 @@
                             Completá el formulario y registrate en GreenerStore
                         </h3>
                         <p class="text-custom-caption text-on-surface-variant mt-xs">
-                            Completá tus datos en el formulario externo y seleccioná el perfil <strong
+                            Ingresá al programa de beneficios de SpeedAgro y seleccioná el perfil <strong
                                 class="text-on-surface">Productor</strong>.
                         </p>
                     </div>
@@ -247,10 +308,11 @@
                     </div>
                     <div class="flex-1 bg-white p-md rounded-xl shadow-sm border border-outline-variant/30 mb-md">
                         <h3 class="text-custom-label text-on-surface font-bold">
-                            Retirá tu regalo
+                            Retirá tu regalo de bienvenida
                         </h3>
                         <p class="text-custom-caption text-on-surface-variant mt-xs">
-                            En menos de 48 hs te asignan tu distribuidor cercano para retirar tu botella de bienvenida.
+                            Constatado tu registro, te notifican tu distribuidor autorizado SpeedAgro más cercano para
+                            retirar tu Silicongel de 250 cc.
                         </p>
                     </div>
                 </div>
@@ -265,18 +327,18 @@
                     </div>
                     <div class="flex-1 bg-white p-md rounded-xl shadow-sm border border-outline-variant/30">
                         <h3 class="text-custom-label text-on-surface font-bold">
-                            Activá más beneficios
+                            Canjeá tu regalo por primera compra
                         </h3>
                         <p class="text-custom-caption text-on-surface-variant mt-xs">
-                            Al realizar tu primera compra en el distribuidor, accedés automáticamente a los regalos
-                            extra.
+                            Al realizar tu primera compra elegible en el distribuidor, recibís tu botella extra y sumás
+                            puntos en GreenerStore.
                         </p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 5. TARJETA DE CIERRE Y DOBLE CALL TO ACTION -->
+        <!-- 6. TARJETA DE CIERRE Y DOBLE CALL TO ACTION -->
         <section class="mt-xxl px-margin-mobile">
             <div
                 class="bg-sa-dark rounded-2xl p-lg flex flex-col items-center gap-md shadow-xl shadow-sa-dark/20 text-center">
@@ -300,6 +362,10 @@
                 <!-- CTA Secundario: Comunidad técnica / Consultas de mezclas WhatsApp -->
                 <a id="btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer"
                     class="w-full h-12 bg-transparent border border-white/30 hover:bg-white/10 active:scale-95 transition-all text-white font-semibold text-custom-label rounded-full flex items-center justify-center gap-2">
+                    <svg class="w-4 h-4 text-sa-gold" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z" />
+                    </svg>
                     <span>Consultas técnicas por WhatsApp</span>
                 </a>
             </div>
@@ -307,13 +373,12 @@
 
         <!-- CIERRE CON LOGO DE SPEEDAGRO POR FUERA DE LA CARTA -->
         <div class="pt-md flex items-center justify-center w-full">
-            <img src="images/Logo-Speed-Agro.png" alt="SpeedAgro" class="h-5 w-auto object-contain" />
+            <img src="Logo-Speed-Agro.png" alt="SpeedAgro" class="h-5 w-auto object-contain" />
         </div>
 
     </main>
 
     <script>
-        // Feedback táctil en tarjetas (mismo comportamiento que index.html)
         document.querySelectorAll('.bg-white, .bg-sa-highlight').forEach(card => {
             card.addEventListener('touchstart', () => {
                 card.style.transform = 'scale(0.98)';
@@ -324,7 +389,6 @@
             });
         });
 
-        // Envío de postMessage al contenedor nativo de la app al hacer clic en los CTAs externos
         document.querySelectorAll('#btn-registro, #btn-whatsapp').forEach(btn => {
             btn.addEventListener('click', (event) => {
                 const targetUrl = btn.getAttribute('href');
