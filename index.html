@@ -14,7 +14,7 @@
     <style>
         body {
             font-family: 'Libre Franklin', sans-serif;
-            background-color: #F3F4F6;
+            background-color: #FFFFFF;
             color: #111827;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
@@ -43,10 +43,6 @@
 
         .bg-sa-dark {
             background-color: #0A3622;
-        }
-
-        .bg-sa-surface {
-            background-color: #F4F5F4;
         }
 
         .bg-sa-gold {
@@ -95,16 +91,16 @@
     </style>
 </head>
 
-<body class="flex justify-center min-h-screen">
+<body class="flex justify-center min-h-screen bg-white">
 
     <!-- Contenedor Mobile-First estándar de Vistaguay WebView -->
     <main
-        class="w-full max-w-[480px] bg-white min-h-screen shadow-lg relative px-5 pt-8 pb-10 overflow-x-hidden flex flex-col gap-9">
+        class="w-full max-w-[480px] bg-white min-h-screen relative px-5 pt-8 pb-12 overflow-x-hidden flex flex-col gap-9">
 
         <!-- 1. BLOQUE HERO -->
         <section class="flex flex-col gap-3">
-            <h1 class="text-[28px] leading-[1.15] tracking-tight text-sa-dark">
-                <span class="font-light block">Máxima eficiencia en cada lote</span>
+            <h1 class="text-[28px] leading-[1.08] tracking-tight text-sa-dark">
+                <span class="font-normal block">Máxima eficiencia en cada lote</span>
                 <span class="font-extrabold block">aplicado con dron.</span>
             </h1>
             <p class="text-[14px] text-gray-600 leading-relaxed">
@@ -113,8 +109,8 @@
                 <strong class="font-bold text-gray-900">rendimiento de tus cultivos</strong> en cada aplicación.
             </p>
 
-            <!-- Imagen Hero Horizontal Redondeada -->
-            <div class="w-full rounded-2xl overflow-hidden mt-1 bg-sa-dark sa-hero-shadow">
+            <!-- Imagen Hero Horizontal Redondeada (22px) -->
+            <div class="w-full rounded-[22px] overflow-hidden mt-1 bg-sa-dark sa-hero-shadow">
                 <img src="images/hero-alianza.jpg"
                     onerror="this.onerror=null; this.src='https://placehold.co/880x440/0A3622/FACC15?text=SpeedAgro+%C3%97+Vistaguay';"
                     alt="Dron agrícola pulverizando con productos SpeedAgro"
@@ -138,7 +134,7 @@
             <div class="grid grid-cols-2 gap-3">
                 <!-- Card 01 -->
                 <div
-                    class="relative overflow-hidden bg-white rounded-2xl p-4 pt-5 border border-gray-200 shadow-sm flex flex-col gap-1.5">
+                    class="relative overflow-hidden bg-white rounded-2xl p-4 pt-5 border border-[#E5E7EB] shadow-[0_1px_3px_rgba(0,0,0,0.04)] flex flex-col gap-1.5">
                     <div class="absolute top-0 left-4 w-8 h-1 bg-[#22C55E] rounded-b-full"></div>
                     <div class="flex items-baseline gap-1.5">
                         <span class="font-brand-black text-[21px] text-sa-dark leading-none pr-0.5">01</span>
@@ -156,7 +152,7 @@
 
                 <!-- Card 02 -->
                 <div
-                    class="relative overflow-hidden bg-white rounded-2xl p-4 pt-5 border border-gray-200 shadow-sm flex flex-col gap-1.5">
+                    class="relative overflow-hidden bg-white rounded-2xl p-4 pt-5 border border-[#E5E7EB] shadow-[0_1px_3px_rgba(0,0,0,0.04)] flex flex-col gap-1.5">
                     <div class="absolute top-0 left-4 w-8 h-1 bg-sa-gold rounded-b-full"></div>
                     <div class="flex items-baseline gap-1.5">
                         <span class="font-brand-black text-[21px] text-sa-dark leading-none pr-0.5">02</span>
@@ -182,7 +178,7 @@
             </h2>
 
             <!-- Tarjeta Protagonista Verde Esmeralda (Silicongel destacado para Productores) -->
-            <div class="rounded-2xl p-5 sa-card-featured text-white flex items-center justify-between gap-4">
+            <div class="rounded-[20px] p-5 sa-card-featured text-white flex items-center justify-between gap-4">
                 <div class="flex flex-col items-start shrink-0">
                     <span
                         class="bg-white text-[#1C7C38] text-[8.5px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full mb-2">
@@ -211,7 +207,7 @@
             <div class="grid grid-cols-2 gap-3">
                 <!-- Card Izquierda: MixFlow -->
                 <div
-                    class="relative overflow-hidden bg-white rounded-2xl p-4 pl-5 border border-gray-200 shadow-sm flex flex-col gap-1.5">
+                    class="relative overflow-hidden bg-white rounded-2xl p-4 pl-5 border border-[#E5E7EB] shadow-[0_1px_3px_rgba(0,0,0,0.04)] flex flex-col gap-1.5">
                     <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-sa-mixflow"></div>
                     <div class="flex flex-col">
                         <span class="text-[9.5px] font-extrabold italic text-gray-700 leading-none">SpeedWet</span>
@@ -227,7 +223,7 @@
 
                 <!-- Card Derecha: HelixClean -->
                 <div
-                    class="relative overflow-hidden bg-white rounded-2xl p-4 pl-5 border border-gray-200 shadow-sm flex flex-col gap-1.5">
+                    class="relative overflow-hidden bg-white rounded-2xl p-4 pl-5 border border-[#E5E7EB] shadow-[0_1px_3px_rgba(0,0,0,0.04)] flex flex-col gap-1.5">
                     <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-sa-helix"></div>
                     <div class="flex flex-col">
                         <span class="text-[9.5px] font-extrabold italic text-gray-700 leading-none">SpeedWet</span>
@@ -254,7 +250,7 @@
             <div class="flex flex-col gap-3">
                 <!-- Beneficio 1: Bienvenida -->
                 <div
-                    class="bg-sa-surface rounded-2xl overflow-hidden border border-gray-200/80 shadow-sm flex items-stretch justify-between">
+                    class="bg-white rounded-2xl overflow-hidden border border-[#E5E7EB] shadow-[0_1px_3px_rgba(0,0,0,0.04)] flex items-stretch justify-between">
                     <div class="p-4 flex flex-col justify-center gap-1 flex-1">
                         <h3 class="text-[13.5px] font-bold text-gray-900 leading-snug">
                             Regalo de bienvenida
@@ -264,11 +260,11 @@
                         </p>
                     </div>
                     <div
-                        class="w-[122px] shrink-0 sa-gradient-diagonal px-3 py-4 flex flex-col items-center justify-center text-center">
-                        <span class="font-brand-black text-[20px] text-sa-gold leading-none pr-0.5">
+                        class="w-[136px] shrink-0 sa-gradient-diagonal px-3 py-5 flex flex-col items-center justify-center text-center">
+                        <span class="font-brand-black text-[21px] text-sa-gold leading-none pr-0.5">
                             Obsequio
                         </span>
-                        <span class="text-[10.5px] font-semibold text-white leading-tight mt-1.5">
+                        <span class="text-[11px] font-semibold text-white leading-tight mt-1.5">
                             XION Silicongel<br>250 ml
                         </span>
                     </div>
@@ -276,7 +272,7 @@
 
                 <!-- Beneficio 2: Primera Compra -->
                 <div
-                    class="bg-sa-surface rounded-2xl overflow-hidden border border-gray-200/80 shadow-sm flex items-stretch justify-between">
+                    class="bg-white rounded-2xl overflow-hidden border border-[#E5E7EB] shadow-[0_1px_3px_rgba(0,0,0,0.04)] flex items-stretch justify-between">
                     <div class="p-4 flex flex-col justify-center gap-1 flex-1">
                         <h3 class="text-[13.5px] font-bold text-gray-900 leading-snug">
                             Regalo en tu primera compra
@@ -287,11 +283,11 @@
                         </p>
                     </div>
                     <div
-                        class="w-[122px] shrink-0 sa-gradient-diagonal px-3 py-4 flex flex-col items-center justify-center text-center">
-                        <span class="font-brand-black text-[26px] text-sa-gold leading-none pr-0.5">
+                        class="w-[136px] shrink-0 sa-gradient-diagonal px-3 py-5 flex flex-col items-center justify-center text-center">
+                        <span class="font-brand-black text-[27px] text-sa-gold leading-none pr-0.5">
                             +1
                         </span>
-                        <span class="text-[10.5px] font-semibold text-white leading-tight mt-1.5">
+                        <span class="text-[11px] font-semibold text-white leading-tight mt-1.5">
                             obsequio<br>de regalo
                         </span>
                     </div>
@@ -357,7 +353,7 @@
 
         <!-- 6. TARJETA DE CIERRE Y CALL TO ACTIONS -->
         <section
-            class="mt-2 rounded-3xl sa-gradient-diagonal px-5 py-7 text-center shadow-xl flex flex-col items-center">
+            class="mt-1 rounded-[24px] sa-gradient-diagonal px-5 py-7 text-center shadow-xl flex flex-col items-center">
             <!-- Logo SpeedAgro integrado arriba del título -->
             <img src="images/Logo-Speed-Agro.png" onerror="this.style.display='none'" alt="SpeedAgro"
                 class="h-6 w-auto object-contain mb-4 brightness-0 invert" />
