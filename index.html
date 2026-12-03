@@ -5,64 +5,92 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>SpeedAgro × Vistaguay | Beneficios para Productores y Asesores</title>
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    colors: {
-                        "surface": "#faf9fe",
-                        "background": "#faf9fe",
-                        "on-surface": "#1a1b1f",
-                        "on-surface-variant": "#414755",
-                        "outline-variant": "#c1c6d7",
-                        sa: {
-                            dark: '#0A3622',
-                            medium: '#134E32',
-                            soft: 'rgba(10, 54, 34, 0.08)',
-                            highlight: '#FFFBEB',
-                            gold: '#FACC15',
-                            goldHover: '#EAB308'
-                        }
-                    },
-                    spacing: {
-                        "xs": "4px",
-                        "sm": "8px",
-                        "md": "16px",
-                        "lg": "24px",
-                        "xl": "32px",
-                        "xxl": "48px",
-                        "margin-mobile": "20px",
-                        "gutter-mobile": "16px"
-                    },
-                    fontSize: {
-                        "custom-h1": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
-                        "custom-sub": ["19px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
-                        "custom-section": ["16px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600" }],
-                        "custom-label": ["13px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "500" }],
-                        "custom-card-title": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
-                        "custom-caption": ["11px", { "lineHeight": "14px", "fontWeight": "400" }],
-                        "custom-xs": ["10px", { "lineHeight": "12px", "fontWeight": "400" }]
-                    }
-                }
-            }
-        }
-    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,700;1,800&family=Montserrat:ital,wght@1,800;1,900&display=swap"
+        rel="stylesheet">
     <style>
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #faf9fe;
-            color: #1a1b1f;
+            background-color: #F3F4F6;
+            color: #111827;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
-            min-height: max(884px, 100dvh);
+        }
+
+        /* Paleta institucional SpeedAgro en CSS puro para garantizar renderizado 100% */
+        .text-sa-dark {
+            color: #0A3622;
+        }
+
+        .text-sa-bright {
+            color: #198744;
+        }
+
+        .text-sa-gold {
+            color: #FACC15;
+        }
+
+        .text-sa-mixflow {
+            color: #6B21A8;
+        }
+
+        .text-sa-helix {
+            color: #65A30D;
+        }
+
+        .bg-sa-dark {
+            background-color: #0A3622;
+        }
+
+        .bg-sa-surface {
+            background-color: #F4F5F4;
+        }
+
+        .bg-sa-gold {
+            background-color: #FACC15;
+        }
+
+        .bg-sa-gold:hover {
+            background-color: #EAB308;
+        }
+
+        .bg-sa-mixflow {
+            background-color: #6B21A8;
+        }
+
+        .bg-sa-helix {
+            background-color: #65A30D;
+        }
+
+        /* Degradé suave y equilibrado sin contraste brusco */
+        .sa-gradient-diagonal {
+            background-color: #114D2F;
+            background-image:
+                radial-gradient(circle at 100% 0%, rgba(33, 128, 74, 0.50) 0%, rgba(33, 128, 74, 0) 68%),
+                radial-gradient(circle at 0% 100%, rgba(163, 132, 21, 0.14) 0%, rgba(15, 76, 46, 0) 58%),
+                linear-gradient(225deg, #176138 0%, #114D2F 52%, #0D3F26 100%);
+        }
+
+        /* Tarjeta protagonista verde claro vibrante (igual a la captura) */
+        .sa-card-featured {
+            background: linear-gradient(90deg, #1C7C38 0%, #228B42 55%, #279A4A 100%);
+            box-shadow: 0 10px 22px -6px rgba(34, 139, 66, 0.35);
+        }
+
+        /* Sombreado verde oscuro para el contenedor Hero */
+        .sa-hero-shadow {
+            box-shadow: 0 14px 30px -6px rgba(10, 54, 34, 0.30);
+        }
+
+        /* Tipografía geométrica ancha y ultra-pesada para números, Obsequio, +1 y marcas SpeedWet */
+        .font-brand-black {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-style: italic;
+            letter-spacing: -0.025em;
         }
     </style>
 </head>
@@ -70,200 +98,201 @@
 <body class="flex justify-center min-h-screen">
 
     <!-- Contenedor Mobile-First estándar de Vistaguay WebView -->
-    <main class="w-full max-w-[480px] bg-background min-h-screen shadow-lg relative pb-xxl overflow-x-hidden">
+    <main
+        class="w-full max-w-[480px] bg-white min-h-screen shadow-lg relative px-5 pt-8 pb-10 overflow-x-hidden flex flex-col gap-7">
 
         <!-- 1. BLOQUE HERO -->
-        <section class="pt-[60px] px-margin-mobile flex flex-col gap-md">
-            <h1 class="text-custom-h1 text-sa-dark uppercase">
-                ASEGURÁ LA MÁXIMA EFICIENCIA EN CADA LOTE APLICADO CON DRON.
+        <section class="flex flex-col gap-3">
+            <h1 class="text-[28px] leading-[1.15] tracking-tight text-sa-dark">
+                <span class="font-light block">Máxima eficiencia en cada lote</span>
+                <span class="font-extrabold block">aplicado con dron.</span>
             </h1>
-            <p class="text-custom-sub text-on-surface-variant">
-                Alianza estratégica SpeedAgro × Vistaguay para proteger la calidad de caldo y el rendimiento de tus
-                cultivos.
+            <p class="text-[14px] text-gray-600 leading-relaxed">
+                Una alianza estratégica entre SpeedAgro y Vistaguay para cuidar la
+                <strong class="font-bold text-gray-900">calidad del caldo</strong> y el
+                <strong class="font-bold text-gray-900">rendimiento de tus cultivos</strong> en cada aplicación.
             </p>
 
-            <!-- Imagen Hero Horizontal Redondeada -->
-            <div
-                class="aspect-[2/1] w-full rounded-xl overflow-hidden mt-sm shadow-sm border border-outline-variant/30 bg-white relative">
-                <img src="images/hero.jfif"
-                    onerror="this.onerror=null; this.src='https://placehold.co/800x400/F8F9FA/0A3622?text=Dron+Agricola+Pulverizando';"
-                    alt="Dron agrícola pulverizando sobre lote" class="w-full h-full object-cover" />
+            <!-- Imagen Hero Horizontal Redondeada con sombreado verde oscuro SpeedAgro -->
+            <div class="w-full rounded-2xl overflow-hidden mt-1 bg-sa-dark sa-hero-shadow">
+                <img src="images/hero-alianza.jpg"
+                    onerror="this.onerror=null; this.src='https://placehold.co/880x440/0A3622/FACC15?text=SpeedAgro+%C3%97+Vistaguay';"
+                    alt="Dron agrícola pulverizando con productos SpeedAgro"
+                    class="w-full h-auto aspect-[2/1] object-cover block" />
             </div>
         </section>
 
-        <!-- 2. SECCIÓN: LA ALIANZA (2 VERTICALES EXCLUSIVAS MIEMBROS VTG) -->
-        <section class="mt-xl px-margin-mobile">
-            <div class="flex items-center justify-between gap-2 mb-md">
-                <h2 class="text-custom-section text-on-surface">
-                    Una alianza pensada para vos
+        <!-- 2. SECCIÓN: UNA ALIANZA PENSADA PARA VOS -->
+        <section class="flex flex-col gap-3.5">
+            <div class="flex items-center justify-between gap-2">
+                <h2 class="text-[18px] leading-tight text-gray-900">
+                    <span class="font-normal">Una alianza </span><strong class="font-extrabold">pensada para
+                        vos.</strong>
                 </h2>
                 <span
-                    class="bg-sa-dark text-sa-gold text-custom-xs font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full shrink-0">
-                    Solo Miembros VTG
+                    class="bg-sa-dark text-sa-gold text-[9px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full shrink-0">
+                    SOLO MIEMBROS VTG
                 </span>
             </div>
 
-            <div class="grid grid-cols-2 gap-md">
-                <!-- Vertical 1: Comunidad Técnica -->
-                <div class="bg-white rounded-xl p-md border border-outline-variant/30 shadow-sm flex flex-col gap-sm">
-                    <div class="w-9 h-9 rounded-full bg-sa-soft text-sa-dark flex items-center justify-center shrink-0">
-                        <svg class="w-5 h-5 block" fill="none" stroke="currentColor" stroke-width="2"
-                            viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
-                        </svg>
+            <div class="grid grid-cols-2 gap-3">
+                <!-- Card 01 -->
+                <div
+                    class="relative overflow-hidden bg-white rounded-2xl p-4 pt-5 border border-gray-200 shadow-sm flex flex-col gap-1.5">
+                    <div class="absolute top-0 left-4 w-8 h-1 bg-[#22C55E] rounded-b-full"></div>
+                    <div class="flex items-baseline gap-1.5">
+                        <span class="font-brand-black text-[21px] text-sa-dark leading-none pr-0.5">01</span>
+                        <span
+                            class="text-[9px] font-extrabold uppercase tracking-wider text-sa-bright">ASESORAMIENTO</span>
                     </div>
-                    <div class="flex flex-col gap-xs">
-                        <h3 class="text-custom-card-title text-sa-dark leading-tight">
-                            Comunidad Técnica de Expertos
-                        </h3>
-                        <p class="text-custom-caption text-on-surface-variant">
-                            Canal directo con referentes técnicos de SpeedAgro para evacuar dudas de mezclas, calidad de
-                            agua y compatibilidad.
-                        </p>
-                    </div>
+                    <h3 class="text-[13px] font-bold text-gray-900 leading-snug mt-0.5">
+                        Comunidad técnica de expertos
+                    </h3>
+                    <p class="text-[11.5px] text-gray-500 leading-relaxed">
+                        Contacto directo con técnicos de SpeedAgro para resolver dudas sobre mezclas, calidad de agua y
+                        compatibilidad.
+                    </p>
                 </div>
 
-                <!-- Vertical 2: GreenerStore -->
-                <div class="bg-white rounded-xl p-md border border-outline-variant/30 shadow-sm flex flex-col gap-sm">
-                    <div class="w-9 h-9 rounded-full bg-sa-gold text-sa-dark flex items-center justify-center shrink-0">
-                        <svg class="w-5 h-5 block" fill="none" stroke="currentColor" stroke-width="2"
-                            viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7" />
-                        </svg>
+                <!-- Card 02 -->
+                <div
+                    class="relative overflow-hidden bg-white rounded-2xl p-4 pt-5 border border-gray-200 shadow-sm flex flex-col gap-1.5">
+                    <div class="absolute top-0 left-4 w-8 h-1 bg-sa-gold rounded-b-full"></div>
+                    <div class="flex items-baseline gap-1.5">
+                        <span class="font-brand-black text-[21px] text-sa-dark leading-none pr-0.5">02</span>
+                        <span
+                            class="text-[9px] font-extrabold uppercase tracking-wider text-sa-bright">BENEFICIOS</span>
                     </div>
-                    <div class="flex flex-col gap-xs">
-                        <h3 class="text-custom-card-title text-sa-dark leading-tight">
-                            Acceso Preferencial GreenerStore
-                        </h3>
-                        <p class="text-custom-caption text-on-surface-variant">
-                            Programa de beneficios de SpeedAgro con regalos de bienvenida, primera compra y suma de
-                            puntos.
-                        </p>
-                    </div>
+                    <h3 class="text-[13px] font-bold text-gray-900 leading-snug mt-0.5">
+                        Acceso preferencial a GreenerStore
+                    </h3>
+                    <p class="text-[11.5px] text-gray-500 leading-relaxed">
+                        Sumate al programa de beneficios de SpeedAgro y obtené regalo de bienvenida, premio en tu
+                        primera compra y puntos.
+                    </p>
                 </div>
             </div>
         </section>
 
-        <!-- 3. SECCIÓN: SOLUCIONES PARA TUS APLICACIONES (1 destacada arriba + 2 columnas abajo) -->
-        <section class="mt-xl px-margin-mobile">
-            <div class="flex flex-col gap-xs mb-md">
-                <h2 class="text-custom-section text-on-surface">
-                    Soluciones para tus aplicaciones
-                </h2>
+        <!-- 3. SECCIÓN: SOLUCIONES PARA TUS APLICACIONES -->
+        <section class="flex flex-col gap-3.5">
+            <h2 class="text-[18px] leading-tight text-gray-900">
+                <span class="font-normal">Soluciones para </span><strong class="font-extrabold">tus
+                    aplicaciones.</strong>
+            </h2>
+
+            <!-- Tarjeta Protagonista Verde Claro Vibrante -->
+            <div class="rounded-2xl p-5 sa-card-featured text-white flex items-center justify-between gap-4">
+                <div class="flex flex-col items-start shrink-0">
+                    <span
+                        class="bg-white text-[#1C7C38] text-[8.5px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full mb-2">
+                        DESTACADO
+                    </span>
+                    <span class="text-[10.5px] font-extrabold italic text-sa-gold leading-none">
+                        SpeedWet
+                    </span>
+                    <span class="font-brand-black text-[21px] text-white leading-tight pr-1">
+                        Silicongel
+                    </span>
+                </div>
+
+                <div class="flex flex-col gap-1 border-l border-white/20 pl-3.5">
+                    <span class="text-[9px] font-extrabold uppercase tracking-wider text-sa-gold">
+                        COADYUVANTE MULTIACCIÓN
+                    </span>
+                    <p class="text-[11.5px] text-white/95 leading-snug">
+                        Concentrado y con el balance exacto de activos para la aplicación aérea. Garantiza cobertura y
+                        penetración óptimas.
+                    </p>
+                </div>
             </div>
 
-            <div class="grid grid-cols-2 gap-md">
-                <!-- Tarjeta 1 ARRIBA (Ancho completo - Producto DESTACADO para Productores) -->
+            <!-- Grid inferior 2 columnas con barra lateral de color -->
+            <div class="grid grid-cols-2 gap-3">
+                <!-- Card Izquierda: MixFlow -->
                 <div
-                    class="col-span-2 relative bg-sa-highlight rounded-xl p-md pt-6 border-2 border-sa-gold shadow-sm flex flex-col items-center text-center gap-sm">
-
-                    <div class="w-10 h-10 rounded-full bg-sa-dark text-white flex items-center justify-center shrink-0">
-                        <svg class="w-5 h-5 block" fill="none" stroke="currentColor" stroke-width="2"
-                            viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3z" />
-                        </svg>
+                    class="relative overflow-hidden bg-white rounded-2xl p-4 pl-5 border border-gray-200 shadow-sm flex flex-col gap-1.5">
+                    <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-sa-mixflow"></div>
+                    <div class="flex flex-col">
+                        <span class="text-[9.5px] font-extrabold italic text-gray-700 leading-none">SpeedWet</span>
+                        <span class="font-brand-black text-[17px] text-sa-mixflow leading-tight">MixFlow</span>
                     </div>
-                    <div class="flex flex-col gap-xs">
-                        <h3 class="text-custom-card-title text-sa-dark leading-tight">
-                            SpeedWet Silicongel
-                        </h3>
-                        <p class="text-custom-caption text-on-surface-variant max-w-sm">
-                            Coadyuvante multiacción más concentrado y con el balance exacto de activos pensado para las
-                            nuevas tecnologías de aplicación aérea. Garantiza cobertura y penetración óptima.
-                        </p>
-                    </div>
+                    <span class="text-[8.5px] font-extrabold uppercase tracking-wider text-gray-500 mt-0.5">
+                        COMPATIBILIZADOR
+                    </span>
+                    <p class="text-[11.5px] text-gray-500 leading-relaxed">
+                        Asegura la estabilidad de la mezcla y previene incompatibilidades entre múltiples activos.
+                    </p>
                 </div>
 
-                <!-- Tarjeta 2 ABAJO IZQ: SpeedWet MixFlow -->
+                <!-- Card Derecha: HelixClean -->
                 <div
-                    class="bg-white rounded-xl p-md border border-outline-variant/30 shadow-sm flex flex-col items-center text-center gap-sm">
-                    <div
-                        class="w-10 h-10 rounded-full bg-sa-soft text-sa-dark flex items-center justify-center shrink-0">
-                        <svg class="w-5 h-5 block" fill="none" stroke="currentColor" stroke-width="2"
-                            viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M9.5 4h5M10.5 4v5.2L6.2 17a1.5 1.5 0 001.3 2.25h9A1.5 1.5 0 0017.8 17l-4.3-7.8V4" />
-                        </svg>
+                    class="relative overflow-hidden bg-white rounded-2xl p-4 pl-5 border border-gray-200 shadow-sm flex flex-col gap-1.5">
+                    <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-sa-helix"></div>
+                    <div class="flex flex-col">
+                        <span class="text-[9.5px] font-extrabold italic text-gray-700 leading-none">SpeedWet</span>
+                        <span class="font-brand-black text-[17px] text-sa-helix leading-tight">HelixClean</span>
                     </div>
-                    <div class="flex flex-col gap-xs">
-                        <h3 class="text-custom-card-title text-on-surface leading-tight">
-                            SpeedWet MixFlow
-                        </h3>
-                        <p class="text-custom-caption text-on-surface-variant">
-                            Compatibilizador preventivo de mezclas que garantiza estabilidad físico-química entre
-                            múltiples activos.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Tarjeta 3 ABAJO DER: SpeedWet HelixClean -->
-                <div
-                    class="bg-white rounded-xl p-md border border-outline-variant/30 shadow-sm flex flex-col items-center text-center gap-sm">
-                    <div
-                        class="w-10 h-10 rounded-full bg-sa-soft text-sa-dark flex items-center justify-center shrink-0">
-                        <svg class="w-5 h-5 block" fill="none" stroke="currentColor" stroke-width="2"
-                            viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M12 3.5C7.5 8.5 5.5 11.8 5.5 14.5a6.5 6.5 0 1013 0c0-2.7-2-6-6.5-11z" />
-                        </svg>
-                    </div>
-                    <div class="flex flex-col gap-xs">
-                        <h3 class="text-custom-card-title text-on-surface leading-tight">
-                            SpeedWet HelixClean
-                        </h3>
-                        <p class="text-custom-caption text-on-surface-variant">
-                            Limpiador y desincrustante profundo para evitar contaminación cruzada entre lotes y
-                            cultivos.
-                        </p>
-                    </div>
+                    <span class="text-[8.5px] font-extrabold uppercase tracking-wider text-gray-500 mt-0.5">
+                        LIMPIADOR
+                    </span>
+                    <p class="text-[11.5px] text-gray-500 leading-relaxed">
+                        Limpia y desincrusta a fondo tu equipo para evitar la contaminación cruzada entre lotes y
+                        cultivos.
+                    </p>
                 </div>
             </div>
         </section>
 
         <!-- 4. SECCIÓN: BENEFICIOS POR SER MIEMBRO DE VTG -->
-        <section class="mt-xl px-margin-mobile">
-            <h2 class="text-custom-section text-on-surface mb-md">
-                Beneficios por ser miembro de VTG
+        <section class="flex flex-col gap-3.5">
+            <h2 class="text-[18px] leading-tight text-gray-900">
+                <span class="font-normal">Beneficios por ser </span><strong class="font-extrabold">miembro de
+                    VTG.</strong>
             </h2>
 
-            <div class="flex flex-col gap-md">
-                <!-- Tarjeta 1: Bienvenida (Anexo I - Clientes VTG) -->
+            <div class="flex flex-col gap-3">
+                <!-- Beneficio 1: Bienvenida -->
                 <div
-                    class="bg-white rounded-xl p-md border border-outline-variant/30 shadow-sm flex items-center justify-between gap-sm">
-                    <div class="flex flex-col gap-xs">
-                        <span class="text-custom-label font-bold text-on-surface leading-snug">
-                            Regalo de bienvenida al registrarte en GreenerStore
-                        </span>
-                        <span class="text-custom-caption text-on-surface-variant">
-                            Programa de beneficios de SpeedAgro
-                        </span>
+                    class="bg-sa-surface rounded-2xl overflow-hidden border border-gray-200/80 shadow-sm flex items-stretch justify-between">
+                    <div class="p-4 flex flex-col justify-center gap-1 flex-1">
+                        <h3 class="text-[13.5px] font-bold text-gray-900 leading-snug">
+                            Regalo de bienvenida
+                        </h3>
+                        <p class="text-[11.5px] text-gray-500 leading-snug">
+                            Te lo llevás al registrarte en GreenerStore, el programa de beneficios de SpeedAgro.
+                        </p>
                     </div>
-                    <div class="text-right flex-shrink-0">
-                        <span
-                            class="inline-block bg-sa-gold text-sa-dark text-custom-caption font-extrabold px-3 py-1.5 rounded-lg leading-tight shadow-sm">
-                            1 botella Silicongel<br>(250 cc) gratis
+                    <div
+                        class="w-[122px] shrink-0 sa-gradient-diagonal px-3 py-4 flex flex-col items-center justify-center text-center">
+                        <span class="font-brand-black text-[20px] text-sa-gold leading-none pr-0.5">
+                            Obsequio
+                        </span>
+                        <span class="text-[10.5px] font-semibold text-white leading-tight mt-1.5">
+                            1 Silicongel<br>de 250 cc
                         </span>
                     </div>
                 </div>
 
-                <!-- Tarjeta 2: Primera Compra (Anexo I - 6 L Silicongel o 20 L MixFlow) -->
+                <!-- Beneficio 2: Primera Compra -->
                 <div
-                    class="bg-white rounded-xl p-md border border-outline-variant/30 shadow-sm flex items-center justify-between gap-sm">
-                    <div class="flex flex-col gap-xs">
-                        <span class="text-custom-label font-bold text-on-surface leading-snug">
-                            En tu 1ª compra de 6 L (1 caja) de SpeedWet Silicongel o 20 L (1 caja) de SpeedWet MixFlow
-                        </span>
-                        <span class="text-custom-caption text-on-surface-variant">
-                            Además sumás puntos en GreenerStore
-                        </span>
+                    class="bg-sa-surface rounded-2xl overflow-hidden border border-gray-200/80 shadow-sm flex items-stretch justify-between">
+                    <div class="p-4 flex flex-col justify-center gap-1 flex-1">
+                        <h3 class="text-[13.5px] font-bold text-gray-900 leading-snug">
+                            Regalo en tu primera compra
+                        </h3>
+                        <p class="text-[11.5px] text-gray-500 leading-snug">
+                            Comprando 1 caja de Silicongel (6 L) o de MixFlow (20 L). Además sumás puntos en
+                            GreenerStore.
+                        </p>
                     </div>
-                    <div class="text-right flex-shrink-0">
-                        <span
-                            class="inline-block bg-sa-dark text-white text-custom-caption font-extrabold px-3 py-1.5 rounded-lg leading-tight shadow-sm">
-                            1 botella Silicongel<br>(250 ml) de regalo
+                    <div
+                        class="w-[122px] shrink-0 sa-gradient-diagonal px-3 py-4 flex flex-col items-center justify-center text-center">
+                        <span class="font-brand-black text-[26px] text-sa-gold leading-none pr-0.5">
+                            +1
+                        </span>
+                        <span class="text-[10.5px] font-semibold text-white leading-tight mt-1.5">
+                            Silicongel de<br>250 cc de regalo
                         </span>
                     </div>
                 </div>
@@ -271,124 +300,94 @@
         </section>
 
         <!-- 5. SECCIÓN: SUMATE EN 3 SIMPLES PASOS -->
-        <section class="mt-xl px-margin-mobile">
-            <h2 class="text-custom-section text-on-surface mb-md">
-                Sumate en 3 simples pasos
+        <section class="flex flex-col gap-4">
+            <h2 class="text-[18px] leading-tight text-gray-900">
+                <span class="font-normal">Sumate en </span><strong class="font-extrabold">3 simples pasos.</strong>
             </h2>
 
-            <div class="flex flex-col">
+            <div class="flex flex-col divide-y divide-gray-200/70">
                 <!-- Paso 1 -->
-                <div class="relative flex gap-md">
-                    <div class="flex flex-col items-center">
-                        <div
-                            class="w-10 h-10 rounded-full bg-sa-gold text-sa-dark text-custom-section font-bold flex items-center justify-center z-10 shrink-0 shadow-sm">
-                            1
-                        </div>
-                        <div class="w-[2px] flex-1 bg-outline-variant/30 my-1"></div>
-                    </div>
-                    <div class="flex-1 bg-white p-md rounded-xl shadow-sm border border-outline-variant/30 mb-md">
-                        <h3 class="text-custom-label text-on-surface font-bold">
-                            Completá el formulario y registrate en GreenerStore
+                <div class="flex items-center gap-2.5 pb-3.5">
+                    <span class="font-brand-black text-[36px] text-sa-dark leading-none w-8 text-center shrink-0">
+                        1.
+                    </span>
+                    <div class="flex flex-col gap-0.5">
+                        <h3 class="text-[13.5px] font-bold text-gray-900 leading-snug">
+                            Registrate en GreenerStore
                         </h3>
-                        <p class="text-custom-caption text-on-surface-variant mt-xs">
-                            Ingresá al programa de beneficios de SpeedAgro y seleccioná el perfil <strong
-                                class="text-on-surface">Productor</strong>.
+                        <p class="text-[12px] text-gray-500 leading-relaxed">
+                            Completá el formulario e ingresá al programa de beneficios de SpeedAgro con perfil <strong
+                                class="font-semibold text-gray-700">Productor</strong>.
                         </p>
                     </div>
                 </div>
 
                 <!-- Paso 2 -->
-                <div class="relative flex gap-md">
-                    <div class="flex flex-col items-center">
-                        <div
-                            class="w-10 h-10 rounded-full bg-sa-gold text-sa-dark text-custom-section font-bold flex items-center justify-center z-10 shrink-0 shadow-sm">
-                            2
-                        </div>
-                        <div class="w-[2px] flex-1 bg-outline-variant/30 my-1"></div>
-                    </div>
-                    <div class="flex-1 bg-white p-md rounded-xl shadow-sm border border-outline-variant/30 mb-md">
-                        <h3 class="text-custom-label text-on-surface font-bold">
+                <div class="flex items-center gap-2.5 py-3.5">
+                    <span class="font-brand-black text-[36px] text-sa-dark leading-none w-8 text-center shrink-0">
+                        2.
+                    </span>
+                    <div class="flex flex-col gap-0.5">
+                        <h3 class="text-[13.5px] font-bold text-gray-900 leading-snug">
                             Retirá tu regalo de bienvenida
                         </h3>
-                        <p class="text-custom-caption text-on-surface-variant mt-xs">
-                            Constatado tu registro, te notifican tu distribuidor autorizado SpeedAgro más cercano para
-                            retirar tu Silicongel de 250 cc.
+                        <p class="text-[12px] text-gray-500 leading-relaxed">
+                            Con tu registro confirmado, te avisamos cuál es el distribuidor autorizado SpeedAgro más
+                            cercano para retirar tu regalo.
                         </p>
                     </div>
                 </div>
 
                 <!-- Paso 3 -->
-                <div class="relative flex gap-md">
-                    <div class="flex flex-col items-center">
-                        <div
-                            class="w-10 h-10 rounded-full bg-sa-gold text-sa-dark text-custom-section font-bold flex items-center justify-center z-10 shrink-0 shadow-sm">
-                            3
-                        </div>
-                    </div>
-                    <div class="flex-1 bg-white p-md rounded-xl shadow-sm border border-outline-variant/30">
-                        <h3 class="text-custom-label text-on-surface font-bold">
-                            Canjeá tu regalo por primera compra
+                <div class="flex items-center gap-2.5 pt-3.5">
+                    <span class="font-brand-black text-[36px] text-sa-dark leading-none w-8 text-center shrink-0">
+                        3.
+                    </span>
+                    <div class="flex flex-col gap-0.5">
+                        <h3 class="text-[13.5px] font-bold text-gray-900 leading-snug">
+                            Sumá tu regalo en la primera compra
                         </h3>
-                        <p class="text-custom-caption text-on-surface-variant mt-xs">
-                            Al realizar tu primera compra elegible en el distribuidor, recibís tu botella extra y sumás
-                            puntos en GreenerStore.
+                        <p class="text-[12px] text-gray-500 leading-relaxed">
+                            En tu primera compra elegible en el distribuidor recibís una botella extra y sumás puntos en
+                            GreenerStore.
                         </p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 6. TARJETA DE CIERRE Y DOBLE CALL TO ACTION -->
-        <section class="mt-xxl px-margin-mobile">
-            <div
-                class="bg-sa-dark rounded-2xl p-lg flex flex-col items-center gap-md shadow-xl shadow-sa-dark/20 text-center">
-                <h2 class="text-white text-custom-sub font-semibold leading-tight mb-xs">
-                    Potenciá cada aplicación y accedé a tus beneficios exclusivos.
-                </h2>
+        <!-- 6. TARJETA DE CIERRE Y CALL TO ACTIONS -->
+        <section
+            class="mt-2 rounded-3xl sa-gradient-diagonal px-5 py-7 text-center shadow-xl flex flex-col items-center">
+            <!-- Logo SpeedAgro integrado arriba del título -->
+            <img src="images/Logo-Speed-Agro.png" onerror="this.style.display='none'" alt="SpeedAgro"
+                class="h-6 w-auto object-contain mb-4 brightness-0 invert" />
 
-                <!-- CTA Principal: Carga de formulario externo -->
+            <h2 class="text-[20px] leading-snug text-white mb-5">
+                <span class="font-light block">Potenciá cada aplicación</span>
+                <span class="font-extrabold block">y accedé a tus beneficios.</span>
+            </h2>
+
+            <div class="w-full flex flex-col gap-3">
+                <!-- CTA Principal -->
                 <a id="btn-registro"
                     href="https://greenerstore.com.ar/ingresar/?redirect_to=https%3A%2F%2Fgreenerstore.com.ar%2F"
                     target="_blank" rel="noopener noreferrer"
-                    class="w-full h-12 bg-sa-gold hover:bg-sa-goldHover active:scale-95 transition-all text-sa-dark font-bold text-custom-label rounded-full shadow-md flex items-center justify-center gap-2">
-                    <span>Completar formulario</span>
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round"
-                            d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25">
-                        </path>
-                    </svg>
+                    class="w-full h-12 bg-sa-gold active:scale-[0.98] transition-all text-sa-dark font-bold text-[14px] rounded-full shadow-md flex items-center justify-center">
+                    Completar formulario
                 </a>
 
-                <!-- CTA Secundario: Comunidad técnica / Consultas de mezclas WhatsApp -->
+                <!-- CTA Secundario -->
                 <a id="btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer"
-                    class="w-full h-12 bg-transparent border border-white/30 hover:bg-white/10 active:scale-95 transition-all text-white font-semibold text-custom-label rounded-full flex items-center justify-center gap-2">
-                    <svg class="w-4 h-4 text-sa-gold" fill="currentColor" viewBox="0 0 24 24">
-                        <path
-                            d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z" />
-                    </svg>
-                    <span>Consultas técnicas por WhatsApp</span>
+                    class="w-full h-12 bg-transparent border border-white/25 hover:bg-white/10 active:scale-[0.98] transition-all text-white font-semibold text-[13px] rounded-full flex items-center justify-center">
+                    Consultas técnicas por WhatsApp
                 </a>
             </div>
         </section>
 
-        <!-- CIERRE CON LOGO DE SPEEDAGRO POR FUERA DE LA CARTA -->
-        <div class="pt-md flex items-center justify-center w-full">
-            <img src="images/Logo-Speed-Agro.png" alt="SpeedAgro" class="h-5 w-auto object-contain" />
-        </div>
-
     </main>
 
     <script>
-        document.querySelectorAll('.bg-white, .bg-sa-highlight').forEach(card => {
-            card.addEventListener('touchstart', () => {
-                card.style.transform = 'scale(0.98)';
-                card.style.transition = 'transform 0.1s ease';
-            });
-            card.addEventListener('touchend', () => {
-                card.style.transform = 'scale(1)';
-            });
-        });
-
         document.querySelectorAll('#btn-registro, #btn-whatsapp').forEach(btn => {
             btn.addEventListener('click', (event) => {
                 const targetUrl = btn.getAttribute('href');
